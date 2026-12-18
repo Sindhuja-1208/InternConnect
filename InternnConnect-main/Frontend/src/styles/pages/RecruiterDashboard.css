@@ -1,0 +1,253 @@
+/* ===== GLOBAL ===== */
+.recruiter-dashboard {
+  font-family: "Inter", "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #f8fbff, #e6f0ff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #1e2a38;
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== NAVBAR ===== */
+.recruiter-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #002b5b;
+  color: #fff;
+  padding: 16px 36px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+}
+
+.recruiter-navbar .brand h3 {
+  margin: 0;
+  font-size: 1.6rem;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.search-and-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-icon {
+  font-size: 40px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.welcome-text {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  font-size: 14px;
+}
+
+.welcome-text .name {
+  color: #bde0ff;
+  font-weight: 600;
+}
+
+.btn-logout {
+  background: #ff5c5c;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.btn-logout:hover {
+  background: #ff3d3d;
+}
+
+/* ===== MAIN CONTENT ===== */
+.recruiter-main {
+  display: grid;
+  grid-template-columns: 2fr 1.2fr;
+  gap: 28px;
+  padding: 40px 60px;
+  flex-grow: 1;
+}
+
+/* ===== LEFT COLUMN (POST FORM + INTERNSHIPS) ===== */
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 43, 91, 0.08);
+  padding: 26px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+}
+
+.post-card h4 {
+  color: #004aad;
+  font-size: 18px;
+  margin-bottom: 16px;
+  font-weight: 700;
+}
+
+.post-card input,
+.post-card textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d0d8e0;
+  margin-bottom: 14px;
+  font-size: 14px;
+  transition: border 0.3s ease;
+}
+.post-card input:focus,
+.post-card textarea:focus {
+  border-color: #0078ff;
+  outline: none;
+}
+
+.btn-post {
+  background: linear-gradient(90deg, #0078ff, #00b4ff);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+.btn-post:hover {
+  background: linear-gradient(90deg, #00b4ff, #0078ff);
+  transform: scale(1.03);
+}
+
+.posted-list h4 {
+  color: #004aad;
+  font-size: 17px;
+  margin-bottom: 10px;
+}
+
+/* ===== INTERNSHIP ITEMS ===== */
+.internship-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.internship-item {
+  background: #f4f8ff;
+  border: 1px solid #d7e3f0;
+  padding: 14px 16px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: 0.3s;
+}
+.internship-item:hover {
+  background: #e9f3ff;
+}
+
+.internship-item .title {
+  color: #002b5b;
+  font-weight: 600;
+}
+.item-actions .btn.small {
+  background: #0078ff;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.item-actions .btn.small:hover {
+  background: #005bb5;
+}
+
+/* ===== RIGHT PANEL (APPLICANTS) ===== */
+.applicants-card {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 43, 91, 0.08);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+.applicants-card::-webkit-scrollbar {
+  width: 6px;
+}
+.applicants-card::-webkit-scrollbar-thumb {
+  background: #b6d1f5;
+  border-radius: 10px;
+}
+
+.applicants-card h4 {
+  color: #004aad;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* ===== TABLE (APPLICANTS LIST) ===== */
+.table-applicants {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.table-applicants th,
+.table-applicants td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid #e6edf7;
+}
+
+.table-applicants th {
+  background: #eaf3ff;
+  color: #004aad;
+  font-weight: 600;
+}
+
+.table-applicants tr:hover td {
+  background: #f6faff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .recruiter-main {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+  .applicants-card {
+    order: -1;
+    max-height: unset;
+  }
+}
+
+@media (max-width: 600px) {
+  .recruiter-navbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+  .btn-logout {
+    width: 100%;
+  }
+}
